@@ -1,0 +1,30 @@
+name: Nova
+options:
+  bundleIdPrefix: com.nova
+  deploymentTarget:
+    iOS: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1"
+targets:
+  Nova:
+    type: application
+    platform: iOS
+    sources: [Nova]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nova.app
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: Nova/Info.plist
+      properties:
+        CFBundleDisplayName: Nova
+        CFBundleShortVersionString: "1.0.0"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSCameraUsageDescription: Nova uses the camera so you can add photos to your notes and journal.
+        NSPhotoLibraryUsageDescription: Nova lets you pick photos for your notes and journal.
+        ITSAppUsesNonExemptEncryption: false
